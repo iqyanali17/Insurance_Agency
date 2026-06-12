@@ -1,0 +1,1146 @@
+<!-- C:/Insurance Agency/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Trusted Insurance Agency | Protection & Lead Management</title>
+  <meta name="description"
+    content="Secure your future with top-tier insurance policies. Get expert advice and custom quotes for Life, Health, Vehicle, Term, and Investment plans today.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Sticky Header & Navbar -->
+  <header>
+    <div class="container navbar">
+      <a href="#home" class="logo-container" id="nav-logo">
+        <div class="logo-icon">I</div>
+        <div>
+          <span class="logo-text">SureAgency</span>
+          <span class="logo-sub">IRDA Registered Broker</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="#about">About</a></li>
+          <li class="nav-dropdown-item">
+            <a href="#services" class="nav-dropdown-toggle">
+              Insurance Plans
+              <svg class="dropdown-arrow" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <ul class="nav-dropdown">
+              <li>
+                <a href="#services" class="nav-dropdown-link" data-plan="life">
+                  <span class="nav-dd-icon" style="background:rgba(2,132,199,0.1);color:#0284c7;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                  </span>
+                  <span class="nav-dd-text">
+                    <strong>Life Insurance</strong>
+                    <small>Secure your family's future</small>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="#services" class="nav-dropdown-link" data-plan="health">
+                  <span class="nav-dd-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                  </span>
+                  <span class="nav-dd-text">
+                    <strong>Health Insurance</strong>
+                    <small>Cover medical emergencies</small>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="#services" class="nav-dropdown-link" data-plan="vehicle">
+                  <span class="nav-dd-icon" style="background:rgba(234,179,8,0.1);color:#ca8a04;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="22" height="13" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="16" x2="12" y2="21"></line></svg>
+                  </span>
+                  <span class="nav-dd-text">
+                    <strong>Vehicle Insurance</strong>
+                    <small>Protect your car & bike</small>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="#services" class="nav-dropdown-link" data-plan="term">
+                  <span class="nav-dd-icon" style="background:rgba(239,68,68,0.1);color:#dc2626;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  </span>
+                  <span class="nav-dd-text">
+                    <strong>Term Plans</strong>
+                    <small>High cover, low premium</small>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="#services" class="nav-dropdown-link" data-plan="investment">
+                  <span class="nav-dd-icon" style="background:rgba(168,85,247,0.1);color:#9333ea;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                  </span>
+                  <span class="nav-dd-text">
+                    <strong>Investment Plans</strong>
+                    <small>Grow wealth systematically</small>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="#services" class="nav-dropdown-link" data-plan="other">
+                  <span class="nav-dd-icon" style="background:rgba(15,45,74,0.1);color:#0f2d4a;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>
+                  </span>
+                  <span class="nav-dd-text">
+                    <strong>Other Plans</strong>
+                    <small>Business & group covers</small>
+                  </span>
+                </a>
+              </li>
+              <li class="nav-dd-footer">
+                <a href="#services" class="nav-dd-view-all">View All Plans →</a>
+              </li>
+            </ul>
+          </li>
+          <li><a href="#compare">Compare Plans</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary nav-cta" id="nav-cta-btn">Get Expert Advice</a>
+      </div>
+
+      <button class="hamburger" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-sec">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">SECURE & TRUSTED PARTNER</span>
+        <h1>Your Trusted Insurance Partner <span>Since 2005</span></h1>
+        <p class="hero-desc">Protecting what matters most to you with customized coverage, licensed advisors, and
+          dedicated 24/7 claims support.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary" id="hero-cta-callback">Request Callback</a>
+          <a href="https://wa.me/1234567890" target="_blank" class="btn btn-accent" id="hero-cta-whatsapp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              style="margin-right:4px;">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+              </path>
+            </svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <!-- Quick Stats Bar -->
+        <div class="stats-bar">
+          <div class="stat-item">
+            <span class="stat-number">20+</span>
+            <span class="stat-label">Years Exp</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">15K+</span>
+            <span class="stat-label">Clients</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">25+</span>
+            <span class="stat-label">Insurers</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">99.2%</span>
+            <span class="stat-label">Claims Ratio</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-container">
+        <div class="hero-img-box">
+          <svg class="hero-svg-graphic" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0284c7" />
+                <stop offset="100%" stop-color="#0d9488" />
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="100" r="80" fill="none" stroke="rgba(2,132,199,0.15)" stroke-width="8"
+              stroke-dasharray="10 5" />
+            <path d="M100 35 L150 55 V105 C150 140 128 168 100 178 C72 168 50 140 50 105 V55 Z"
+              fill="url(#shieldGrad)" />
+            <path d="M85 110 L95 120 L120 95" fill="none" stroke="white" stroke-width="8" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About the Agency Section -->
+  <section id="about" class="section-padding" style="background-color: #ffffff;">
+    <div class="container about-grid">
+      <div class="about-graphics">
+        <div class="about-img-frame">
+          <div class="about-lead-graphic">
+            <svg width="150" height="150" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"
+              style="fill: var(--primary);">
+              <circle cx="50" cy="35" r="20" />
+              <path d="M50 60 C30 60 15 75 15 95 H85 C85 75 70 60 50 60 Z" />
+            </svg>
+          </div>
+          <div class="about-lead-intro">
+            <div class="about-lead-name">Rajesh Sharma</div>
+            <div class="about-lead-title">Managing Director & Principal Officer</div>
+          </div>
+        </div>
+        <div class="about-credentials">
+          <strong>IRDA Registration No:</strong> DB-783/20<br>
+          Licensed Brokers Category | Validity: Oct 2028
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="badge">WHO WE ARE</span>
+        <h2>Over Two Decades of Unwavering Integrity and Security</h2>
+        <p class="about-text">Founded in 2005, SureAgency has grown from a local family-owned insurance advisory into a
+          premier, highly trusted brokerage. We was built on the core belief that insurance shouldn't be confusing,
+          transactional, or generic. Our mission is to understand your specific needs first, then compare options across
+          25+ top-rated insurers to build a personalized safety net.</p>
+        <p class="about-text">Whether you are protecting your family's future, safeguarding your business assets, or
+          planning your retirement investments, our licensed team is with you every step of the way—especially when it
+          matters most: filing and securing your claims.</p>
+
+        <div class="about-features">
+          <div class="about-feat-item">
+            <div class="about-feat-icon">✓</div>
+            <div class="about-feat-text">
+              <h4>Licensed Advisors</h4>
+              <p>100% IRDA certified professionals offering unbiased advice.</p>
+            </div>
+          </div>
+          <div class="about-feat-item">
+            <div class="about-feat-icon">✓</div>
+            <div class="about-feat-text">
+              <h4>End-to-End Claims</h4>
+              <p>From filing to final settlement, we do all the heavy lifting.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Indicators & Partner Logos -->
+  <section class="trust-sec">
+    <div class="container trust-flex">
+
+      <!-- Section heading -->
+      <div class="trust-header">
+        <span class="badge">TRUSTED PARTNERS</span>
+        <h2 class="trust-heading">Backed by India's Leading Insurers</h2>
+        <p class="trust-subtext">We are an IRDA registered broker partnered with 25+ top-rated insurance companies so you always get the best plan at the best price.</p>
+      </div>
+
+      <!-- Infinite auto-scroll carousel -->
+      <div class="partners-carousel-wrap">
+        <div class="partners-track" id="partnersTrack">
+
+          <!-- Set 1 -->
+          <div class="partner-card" style="--accent-clr:#e63946;">
+            <div class="partner-logo-box">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="28" fill="#e63946" opacity="0.1"/>
+                <text x="28" y="22" font-family="Outfit,sans-serif" font-weight="900" font-size="11" fill="#e63946" text-anchor="middle">LIC</text>
+                <text x="28" y="36" font-family="Outfit,sans-serif" font-weight="700" font-size="8" fill="#e63946" text-anchor="middle">INDIA</text>
+              </svg>
+            </div>
+            <span class="partner-name">LIC India</span>
+            <span class="partner-type">Life</span>
+          </div>
+
+          <div class="partner-card" style="--accent-clr:#0284c7;">
+            <div class="partner-logo-box">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="28" fill="#0284c7" opacity="0.1"/>
+                <text x="28" y="22" font-family="Outfit,sans-serif" font-weight="900" font-size="10" fill="#0284c7" text-anchor="middle">HDFC</text>
+                <text x="28" y="36" font-family="Outfit,sans-serif" font-weight="700" font-size="8" fill="#0284c7" text-anchor="middle">LIFE</text>
+              </svg>
+            </div>
+            <span class="partner-name">HDFC Life</span>
+            <span class="partner-type">Life</span>
+          </div>
+
+          <div class="partner-card" style="--accent-clr:#0d9488;">
+            <div class="partner-logo-box">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="28" fill="#0d9488" opacity="0.1"/>
+                <text x="28" y="22" font-family="Outfit,sans-serif" font-weight="900" font-size="9" fill="#0d9488" text-anchor="middle">STAR</text>
+                <text x="28" y="36" font-family="Outfit,sans-serif" font-weight="700" font-size="7.5" fill="#0d9488" text-anchor="middle">HEALTH</text>
+              </svg>
+            </div>
+            <span class="partner-name">Star Health</span>
+            <span class="partner-type">Health</span>
+          </div>
+
+          <div class="partner-card" style="--accent-clr:#f97316;">
+            <div class="partner-logo-box">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="28" fill="#f97316" opacity="0.1"/>
+                <text x="28" y="22" font-family="Outfit,sans-serif" font-weight="900" font-size="10" fill="#f97316" text-anchor="middle">ICICI</text>
+                <text x="28" y="36" font-family="Outfit,sans-serif" font-weight="700" font-size="7" fill="#f97316" text-anchor="middle">LOMBARD</text>
+              </svg>
+            </div>
+            <span class="partner-name">ICICI Lombard</span>
+            <span class="partner-type">General</span>
+          </div>
+
+          <div class="partner-card" style="--accent-clr:#7c3aed;">
+            <div class="partner-logo-box">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="28" fill="#7c3aed" opacity="0.1"/>
+                <text x="28" y="22" font-family="Outfit,sans-serif" font-weight="900" font-size="10" fill="#7c3aed" text-anchor="middle">TATA</text>
+                <text x="28" y="36" font-family="Outfit,sans-serif" font-weight="700" font-size="8.5" fill="#7c3aed" text-anchor="middle">AIG</text>
+              </svg>
+            </div>
+            <span class="partner-name">Tata AIG</span>
+            <span class="partner-type">General</span>
+          </div>
+
+          <div class="partner-card" style="--accent-clr:#0f2d4a;">
+            <div class="partner-logo-box">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="28" fill="#0f2d4a" opacity="0.1"/>
+                <text x="28" y="22" font-family="Outfit,sans-serif" font-weight="900" font-size="9.5" fill="#0f2d4a" text-anchor="middle">BAJAJ</text>
+                <text x="28" y="36" font-family="Outfit,sans-serif" font-weight="700" font-size="7" fill="#0f2d4a" text-anchor="middle">ALLIANZ</text>
+              </svg>
+            </div>
+            <span class="partner-name">Bajaj Allianz</span>
+            <span class="partner-type">General</span>
+          </div>
+
+          <div class="partner-card" style="--accent-clr:#059669;">
+            <div class="partner-logo-box">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="28" fill="#059669" opacity="0.1"/>
+                <text x="28" y="22" font-family="Outfit,sans-serif" font-weight="900" font-size="9.5" fill="#059669" text-anchor="middle">SBI</text>
+                <text x="28" y="36" font-family="Outfit,sans-serif" font-weight="700" font-size="8" fill="#059669" text-anchor="middle">LIFE</text>
+              </svg>
+            </div>
+            <span class="partner-name">SBI Life</span>
+            <span class="partner-type">Life</span>
+          </div>
+
+          <div class="partner-card" style="--accent-clr:#db2777;">
+            <div class="partner-logo-box">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="28" fill="#db2777" opacity="0.1"/>
+                <text x="28" y="22" font-family="Outfit,sans-serif" font-weight="900" font-size="9" fill="#db2777" text-anchor="middle">NIVA</text>
+                <text x="28" y="36" font-family="Outfit,sans-serif" font-weight="700" font-size="8" fill="#db2777" text-anchor="middle">BUPA</text>
+              </svg>
+            </div>
+            <span class="partner-name">Niva Bupa</span>
+            <span class="partner-type">Health</span>
+          </div>
+
+          <div class="partner-card" style="--accent-clr:#ca8a04;">
+            <div class="partner-logo-box">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="28" fill="#ca8a04" opacity="0.1"/>
+                <text x="28" y="22" font-family="Outfit,sans-serif" font-weight="900" font-size="9.5" fill="#ca8a04" text-anchor="middle">MAX</text>
+                <text x="28" y="36" font-family="Outfit,sans-serif" font-weight="700" font-size="8" fill="#ca8a04" text-anchor="middle">LIFE</text>
+              </svg>
+            </div>
+            <span class="partner-name">Max Life</span>
+            <span class="partner-type">Life</span>
+          </div>
+
+          <div class="partner-card" style="--accent-clr:#0ea5e9;">
+            <div class="partner-logo-box">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="28" fill="#0ea5e9" opacity="0.1"/>
+                <text x="28" y="22" font-family="Outfit,sans-serif" font-weight="900" font-size="9" fill="#0ea5e9" text-anchor="middle">CARE</text>
+                <text x="28" y="36" font-family="Outfit,sans-serif" font-weight="700" font-size="7.5" fill="#0ea5e9" text-anchor="middle">HEALTH</text>
+              </svg>
+            </div>
+            <span class="partner-name">Care Health</span>
+            <span class="partner-type">Health</span>
+          </div>
+
+        </div><!-- end .partners-track -->
+      </div><!-- end .partners-carousel-wrap -->
+
+      <!-- Trust badges row -->
+      <div class="trust-badges">
+        <div class="badge-item">
+          <div class="badge-icon-wrap" style="color:#eab308;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+            </svg>
+          </div>
+          <div class="badge-details">
+            <span>4.8 / 5 Rating</span>
+            <small>1,200+ Verified Google Reviews</small>
+          </div>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon-wrap" style="color:#0284c7;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+            </svg>
+          </div>
+          <div class="badge-details">
+            <span>MDRT Quality Award</span>
+            <small>Million Dollar Round Table</small>
+          </div>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon-wrap" style="color:#0d9488;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2z"/>
+            </svg>
+          </div>
+          <div class="badge-details">
+            <span>Best Brokerage 2024</span>
+            <small>National Insurance Excellence</small>
+          </div>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon-wrap" style="color:#e63946;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+            </svg>
+          </div>
+          <div class="badge-details">
+            <span>IRDA Registered</span>
+            <small>Reg No. DB-783/20 | Valid Oct 2028</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Insurance Types (Services) Section -->
+  <section id="services" class="section-padding" style="background-color: #ffffff;">
+    <div class="container">
+      <span class="badge text-center" style="display:block; width:fit-content; margin:0 auto 16px auto;">OUR
+        OFFERINGS</span>
+      <h2 class="section-title text-center">Tailored Policies for Every Need</h2>
+      <p class="section-desc text-center">We compare hundreds of policies from the country's top insurers to find the
+        exact plan that fits your protection parameters.</p>
+
+      <div class="services-grid">
+        <!-- Life Insurance -->
+        <div class="service-card" data-plan="life" role="button" tabindex="0">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3>Life Insurance</h3>
+          <p>Secure your family's future and provide them financial support even when you are not around.</p>
+          <span class="service-link">View Details →</span>
+        </div>
+
+        <!-- Health Insurance -->
+        <div class="service-card" data-plan="health" role="button" tabindex="0">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+          </div>
+          <h3>Health Insurance</h3>
+          <p>Cover medical emergencies, hospitalization expenses, and surgeries without draining your savings.</p>
+          <span class="service-link">View Details →</span>
+        </div>
+
+        <!-- Vehicle Insurance -->
+        <div class="service-card" data-plan="vehicle" role="button" tabindex="0">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="22" height="13" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="16" x2="12" y2="21"></line></svg>
+          </div>
+          <h3>Vehicle Insurance</h3>
+          <p>Protect your car and two-wheeler from accidents, theft, natural disasters, and third-party liabilities.</p>
+          <span class="service-link">View Details →</span>
+        </div>
+
+        <!-- Term Plans -->
+        <div class="service-card" data-plan="term" role="button" tabindex="0">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <h3>Term Plans</h3>
+          <p>High financial coverage at extremely low and affordable premiums. Ideal for core protection.</p>
+          <span class="service-link">View Details →</span>
+        </div>
+
+        <!-- Investment Plans -->
+        <div class="service-card" data-plan="investment" role="button" tabindex="0">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </div>
+          <h3>Investment Plans</h3>
+          <p>Grow your wealth systematically with premium, highly stable insurance-backed wealth growth plans.</p>
+          <span class="service-link">View Details →</span>
+        </div>
+
+        <!-- Other Plans -->
+        <div class="service-card" data-plan="other" role="button" tabindex="0">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>
+          </div>
+          <h3>Other Plans</h3>
+          <p>Custom insurance products tailored to your commercial business liabilities or group requirements.</p>
+          <span class="service-link">View Details →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Insurance Detail Modal ─────────────────────────────────────────── -->
+  <div id="planModal" class="plan-modal" role="dialog" aria-modal="true" aria-labelledby="planModalTitle">
+    <div class="plan-modal-backdrop"></div>
+    <div class="plan-modal-box">
+      <!-- Close -->
+      <button class="plan-modal-close" id="planModalClose" aria-label="Close">&times;</button>
+
+      <!-- Header band -->
+      <div class="plan-modal-header" id="planModalHeader">
+        <div class="plan-modal-icon" id="planModalIcon"></div>
+        <div>
+          <p class="plan-modal-label" id="planModalLabel"></p>
+          <h2 class="plan-modal-title" id="planModalTitle"></h2>
+        </div>
+      </div>
+
+      <!-- Scrollable body -->
+      <div class="plan-modal-body">
+
+        <!-- About -->
+        <p class="plan-modal-desc" id="planModalDesc"></p>
+
+        <!-- Key benefits -->
+        <h4 class="plan-modal-section-title">Key Benefits</h4>
+        <ul class="plan-modal-benefits" id="planModalBenefits"></ul>
+
+        <!-- Who is it for -->
+        <h4 class="plan-modal-section-title">Who Should Buy?</h4>
+        <p class="plan-modal-who" id="planModalWho"></p>
+
+        <!-- Quick stats strip -->
+        <div class="plan-modal-stats" id="planModalStats"></div>
+
+        <!-- Top insurers -->
+        <h4 class="plan-modal-section-title">Top Insurers We Work With</h4>
+        <div class="plan-modal-insurers" id="planModalInsurers"></div>
+
+      </div>
+
+      <!-- Sticky footer CTA -->
+      <div class="plan-modal-footer">
+        <div class="plan-modal-footer-text">
+          <strong>Ready to get covered?</strong>
+          <span>Our advisors call back within 15 minutes.</span>
+        </div>
+        <a href="#contact" class="btn btn-primary plan-modal-cta" id="planModalCta">Get Free Advice</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compare Plans Section -->
+  <section id="compare" class="section-padding compare-section">
+    <div class="container">
+      <span class="badge text-center" style="display:block; width:fit-content; margin:0 auto 16px auto;">PLAN COMPARISON</span>
+      <h2 class="section-title text-center">Compare & Choose the Best Plan</h2>
+      <p class="section-desc text-center">Select an insurance type below to compare top plans side by side and find the one that fits your needs perfectly.</p>
+
+      <!-- Insurance Type Selector Tabs -->
+      <div class="compare-tabs">
+        <button class="compare-tab active" data-type="life">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          Life Insurance
+        </button>
+        <button class="compare-tab" data-type="health">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+          Health Insurance
+        </button>
+        <button class="compare-tab" data-type="vehicle">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="22" height="13" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="16" x2="12" y2="21"></line></svg>
+          Vehicle Insurance
+        </button>
+        <button class="compare-tab" data-type="term">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          Term Plans
+        </button>
+        <button class="compare-tab" data-type="investment">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          Investment Plans
+        </button>
+      </div>
+
+      <!-- Compare Table Container -->
+      <div class="compare-table-wrap" id="compareTableWrap">
+        <!-- Dynamically rendered by JS -->
+      </div>
+
+      <!-- CTA below table -->
+      <div class="compare-cta">
+        <p>Need help choosing the right plan? Our experts will guide you for free.</p>
+        <a href="#contact" class="btn btn-primary">Get Free Expert Advice</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section id="reviews" class="section-padding reviews-section">
+    <div class="container">
+      <span class="badge text-center"
+        style="display:block; width:fit-content; margin:0 auto 16px auto;">TESTIMONIALS</span>
+      <h2 class="section-title text-center">What Our Clients Say</h2>
+      <p class="section-desc text-center">Hear directly from families and business owners whom we have helped protect
+        over the years.</p>
+
+      <!-- Text Reviews Grid (Minimum 6) -->
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"SureAgency handled my medical claim seamlessly. They handled everything with the
+            insurer. High-trust group."</p>
+          <div class="review-author">
+            <span class="author-name">Anil K.</span>
+            <span class="author-city">Mumbai</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Outstanding customer service. Rajesh explained the fine print of the term insurance
+            policy. Very happy."</p>
+          <div class="review-author">
+            <span class="author-name">Priya S.</span>
+            <span class="author-city">Delhi</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Got my car claims approved in 48 hours thanks to the prompt help from their dedicated
+            support staff."</p>
+          <div class="review-author">
+            <span class="author-name">Rahul M.</span>
+            <span class="author-city">Bangalore</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Unbiased comparison that saved me 20% on my commercial shop policy premium. Highly
+            recommended!"</p>
+          <div class="review-author">
+            <span class="author-name">Meena D.</span>
+            <span class="author-city">Pune</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Great experience moving all my family policies to SureAgency. They keep tracking
+            deadlines and renewals."</p>
+          <div class="review-author">
+            <span class="author-name">Vikram J.</span>
+            <span class="author-city">Chennai</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The claim ratio they claim is real. They stood by me during my family's critical
+            health check claim."</p>
+          <div class="review-author">
+            <span class="author-name">Sneha A.</span>
+            <span class="author-city">Kolkata</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video Testimonials -->
+      <div class="video-section">
+        <h3 class="video-section-title">Video Success Stories</h3>
+        <div class="videos-flex">
+          <!-- Video 1: Life Insurance Explained -->
+          <div class="video-wrapper video-trigger" data-video-url="https://www.youtube.com/watch?v=tku7I_KWGnk" title="Play Video: Life Insurance Explained">
+            <div class="video-thumbnail">
+              <img src="https://img.youtube.com/vi/tku7I_KWGnk/hqdefault.jpg" alt="Life Insurance Explained"
+                onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#0f2d4a,#0284c7)';">
+              <div class="video-play-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <div class="video-label">Life Insurance Explained</div>
+            </div>
+          </div>
+          <!-- Video 2: Health Insurance Explained -->
+          <div class="video-wrapper video-trigger" data-video-url="https://www.youtube.com/watch?v=jpAY1f_1A5M" title="Play Video: Health Insurance Explained">
+            <div class="video-thumbnail">
+              <img src="https://img.youtube.com/vi/jpAY1f_1A5M/hqdefault.jpg" alt="Health Insurance Explained"
+                onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#0d9488,#0284c7)';">
+              <div class="video-play-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <div class="video-label">Health Insurance Explained</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery Section -->
+  <section id="gallery" class="section-padding gallery-section">
+    <div class="container">
+      <span class="badge text-center" style="display:block;width:fit-content;margin:0 auto 16px auto;">GALLERY</span>
+      <h2 class="section-title text-center">Life at SureAgency</h2>
+      <p class="section-desc text-center">A glimpse of our office, award ceremonies, team moments, and the families we protect every day.</p>
+
+      <!-- Filter tabs -->
+      <div class="gallery-filters">
+        <button class="gallery-filter active" data-filter="all">All</button>
+        <button class="gallery-filter" data-filter="team">Team</button>
+        <button class="gallery-filter" data-filter="office">Office</button>
+        <button class="gallery-filter" data-filter="awards">Awards</button>
+        <button class="gallery-filter" data-filter="clients">Clients</button>
+        <button class="gallery-filter" data-filter="events">Events</button>
+      </div>
+
+      <!-- Masonry grid -->
+      <div class="gallery-grid" id="galleryGrid">
+
+        <!-- Team -->
+        <div class="gallery-item gallery-item--tall" data-category="team" data-caption="Annual Team Meet 2025" data-img="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=80" alt="Annual Team Meet 2025" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Team</span>
+              <h4>Annual Team Meet 2025</h4>
+              <p>Our 50+ member strong family coming together.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Office -->
+        <div class="gallery-item" data-category="office" data-caption="Mumbai Headquarters" data-img="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Mumbai Headquarters" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Office</span>
+              <h4>Mumbai Headquarters</h4>
+              <p>Our modern workspace at MG Road.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Awards -->
+        <div class="gallery-item" data-category="awards" data-caption="IRDA Excellence Award 2024" data-img="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=800&q=80" alt="IRDA Excellence Award 2024" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Awards</span>
+              <h4>IRDA Excellence Award 2024</h4>
+              <p>Recognised as Best Broker of the Year.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clients -->
+        <div class="gallery-item gallery-item--tall" data-category="clients" data-caption="Happy Client Family" data-img="https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=800&q=80" alt="Happy Client Family" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Clients</span>
+              <h4>Happy Client Family</h4>
+              <p>15,000+ families protected and counting.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Events -->
+        <div class="gallery-item gallery-item--wide" data-category="events" data-caption="Insurance Awareness Seminar — Pune" data-img="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80" alt="Insurance Awareness Seminar" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Events</span>
+              <h4>Insurance Awareness Seminar — Pune</h4>
+              <p>Educating 500+ attendees on smart insurance planning.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Office 2 -->
+        <div class="gallery-item" data-category="office" data-caption="Advisor Consultation Room" data-img="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=800&q=80" alt="Advisor Consultation Room" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Office</span>
+              <h4>Advisor Consultation Room</h4>
+              <p>Private space for personalised guidance.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Team 2 -->
+        <div class="gallery-item" data-category="team" data-caption="Leadership Team 2025" data-img="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="Leadership Team 2025" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Team</span>
+              <h4>Leadership Team 2025</h4>
+              <p>The minds driving SureAgency's vision forward.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clients 2 -->
+        <div class="gallery-item" data-category="clients" data-caption="Claim Settlement Handover" data-img="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="Claim Settlement Handover" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Clients</span>
+              <h4>Claim Settlement Handover</h4>
+              <p>₹2.4 Cr settlement delivered in 72 hours.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Awards 2 -->
+        <div class="gallery-item gallery-item--tall" data-category="awards" data-caption="MDRT Recognition Ceremony" data-img="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80" alt="MDRT Recognition Ceremony" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Awards</span>
+              <h4>MDRT Recognition Ceremony</h4>
+              <p>Million Dollar Round Table — 3rd consecutive year.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Events 2 -->
+        <div class="gallery-item" data-category="events" data-caption="Corporate Health Camp" data-img="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80" alt="Corporate Health Camp" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Events</span>
+              <h4>Corporate Health Camp</h4>
+              <p>Free health check-ups for 200+ employees.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Office 3 -->
+        <div class="gallery-item gallery-item--wide" data-category="office" data-caption="New Regional Branch — Bangalore" data-img="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=1200&q=80" alt="New Regional Branch Bangalore" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-inner">
+              <span class="gallery-cat-tag">Office</span>
+              <h4>New Regional Branch — Bangalore</h4>
+              <p>Expanding our presence across India.</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end gallery-grid -->
+    </div>
+  </section>
+
+  <!-- Enhanced Image Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" aria-label="Close">&times;</button>
+      <button class="lightbox-nav lightbox-prev" aria-label="Previous">&#8249;</button>
+      <button class="lightbox-nav lightbox-next" aria-label="Next">&#8250;</button>
+      <div class="lightbox-img-wrap">
+        <img class="lightbox-img" src="" alt="Gallery Image">
+      </div>
+      <div class="lightbox-info">
+        <span class="lightbox-cat"></span>
+        <span class="lightbox-caption"></span>
+        <span class="lightbox-counter"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video Lightbox Modal Container -->
+  <div id="videoLightbox" class="lightbox">
+    <div class="lightbox-content" style="max-width: 800px; width: 90%; background: #000; padding: 0;">
+      <button class="lightbox-close" id="closeVideoLightbox" style="top: -40px;">&times;</button>
+      <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; width: 100%;">
+        <iframe id="lightboxVideoFrame" src="" title="Video Player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Expert Callback Form (Contact) Section -->
+  <section id="contact" class="section-padding contact-section">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="badge">GET IN TOUCH</span>
+        <h2>Schedule an Expert Consultation</h2>
+        <p class="contact-subtitle">Receive dedicated, unbiased guidance on plan parameters. Fill out the form, and a
+          licensed advisor will call you back within 15 minutes.</p>
+
+        <div class="contact-methods">
+          <div class="method-item">
+            <div class="method-icon">📞</div>
+            <div class="method-details">
+              <span>Immediate Helpline</span>
+              <a href="tel:+1234567890">+123-456-7890</a>
+            </div>
+          </div>
+
+          <div class="method-item">
+            <div class="method-icon">✉️</div>
+            <div class="method-details">
+              <span>Email Support</span>
+              <a href="mailto:support@sureagency.com">support@sureagency.com</a>
+            </div>
+          </div>
+
+          <div class="method-item">
+            <div class="method-icon">📍</div>
+            <div class="method-details">
+              <span>Main Office</span>
+              <p>102, Blue Heights, MG Road, Mumbai - 400001</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-box">
+        <!-- Success State Display Inside Card -->
+        <div class="form-success-overlay" id="successOverlay">
+          <div class="success-icon">✓</div>
+          <h3>Thank You!</h3>
+          <p>Your callback request has been received. One of our IRDA licensed advisors will call you back shortly.</p>
+          <button class="btn btn-primary" id="closeSuccess">Request Another Callback</button>
+        </div>
+
+        <!-- The Lead Form -->
+        <form id="callbackForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" class="form-control" placeholder="Enter your full name">
+            <div class="error-msg">Full name is required.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="mobile">Mobile Number *</label>
+            <input type="tel" id="mobile" class="form-control" placeholder="e.g. 9876543210">
+            <div class="error-msg">Mobile number is required.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="city">City *</label>
+            <input type="text" id="city" class="form-control" placeholder="Your City">
+            <div class="error-msg">City name is required.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="insuranceType">Insurance Type Interested In *</label>
+            <select id="insuranceType" class="form-control">
+              <option value="">-- Select Insurance Type --</option>
+              <option value="Life">Life Insurance</option>
+              <option value="Health">Health Insurance</option>
+              <option value="Vehicle">Vehicle Insurance</option>
+              <option value="Term">Term Plan</option>
+              <option value="Investment">Investment Plan</option>
+              <option value="Other">Other / Commercial</option>
+            </select>
+            <div class="error-msg">Please select an insurance type.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="note">Short Note (Optional)</label>
+            <textarea id="note" class="form-control" rows="3"
+              placeholder="Any specific requirements or best time to call..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Submit Callback
+            Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Contact Buttons -->
+  <div class="floating-widgets">
+    <!-- Floating Call -->
+    <a href="tel:+1234567890" class="float-btn float-nav-wa" title="Call Us Now" id="nav-wa-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/>
+      </svg>
+    </a>
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/1234567890" target="_blank" class="float-btn float-whatsapp" title="Chat on WhatsApp"
+      id="floating-wa">
+      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 32 32" fill="currentColor">
+        <path d="M16 0C7.164 0 0 7.163 0 16c0 2.822.737 5.469 2.027 7.773L0 32l8.489-2.002A15.93 15.93 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.27 13.27 0 0 1-6.771-1.848l-.486-.29-5.034 1.188 1.216-4.898-.317-.502A13.26 13.26 0 0 1 2.667 16C2.667 8.637 8.637 2.667 16 2.667S29.333 8.637 29.333 16 23.363 29.333 16 29.333zm7.27-9.862c-.398-.199-2.352-1.161-2.717-1.293-.364-.133-.63-.199-.895.199-.265.398-1.027 1.293-1.26 1.558-.232.265-.464.298-.862.1-.398-.2-1.681-.62-3.202-1.976-1.183-1.056-1.982-2.36-2.214-2.758-.232-.398-.025-.613.174-.811.179-.178.398-.464.597-.696.199-.232.265-.398.398-.663.133-.265.066-.497-.033-.696-.1-.199-.895-2.157-1.227-2.953-.323-.775-.65-.67-.895-.683l-.762-.013c-.265 0-.696.1-1.06.497-.364.398-1.393 1.36-1.393 3.317s1.426 3.847 1.625 4.112c.199.265 2.807 4.286 6.802 6.01.95.41 1.692.655 2.27.839.953.303 1.822.26 2.508.158.765-.114 2.352-.962 2.684-1.89.332-.928.332-1.724.232-1.89-.099-.165-.364-.265-.762-.464z"/>
+      </svg>
+    </a>
+    <!-- Floating Call (Mobile Only) -->
+    <a href="tel:+1234567890" class="float-btn float-call" title="Call Us Directly" id="floating-call">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+        </path>
+      </svg>
+    </a>
+  </div>
+
+  <!-- Footer Section -->
+  <footer>
+
+    <!-- Top footer grid -->
+    <div class="container footer-top">
+
+      <!-- Col 1: Brand -->
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <div class="logo-icon">I</div>
+          <div>
+            <span class="logo-text">SureAgency</span>
+            <span class="logo-sub">IRDA Registered Broker</span>
+          </div>
+        </a>
+        <p class="footer-desc">Your dedicated IRDA licensed partner protecting families, vehicles, and businesses since 2005. Unbiased advice, 25+ insurers, 99.2% claim settlement.</p>
+
+        <!-- Social icons -->
+        <div class="footer-socials">
+          <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="social-icon" title="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-icon" title="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://youtube.com" target="_blank" aria-label="YouTube" class="social-icon" title="YouTube">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="social-icon" title="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://wa.me/1234567890" target="_blank" aria-label="WhatsApp" class="social-icon social-wa" title="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 32 32" fill="currentColor"><path d="M16 0C7.164 0 0 7.163 0 16c0 2.822.737 5.469 2.027 7.773L0 32l8.489-2.002A15.93 15.93 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm7.27 22.138c-.398-.199-2.352-1.161-2.717-1.293-.364-.133-.63-.199-.895.199-.265.398-1.027 1.293-1.26 1.558-.232.265-.464.298-.862.1-.398-.2-1.681-.62-3.202-1.976-1.183-1.056-1.982-2.36-2.214-2.758-.232-.398-.025-.613.174-.811.179-.178.398-.464.597-.696.199-.232.265-.398.398-.663.133-.265.066-.497-.033-.696-.1-.199-.895-2.157-1.227-2.953-.323-.775-.65-.67-.895-.683l-.762-.013c-.265 0-.696.1-1.06.497-.364.398-1.393 1.36-1.393 3.317s1.426 3.847 1.625 4.112c.199.265 2.807 4.286 6.802 6.01.95.41 1.692.655 2.27.839.953.303 1.822.26 2.508.158.765-.114 2.352-.962 2.684-1.89.332-.928.332-1.724.232-1.89-.099-.165-.364-.265-.762-.464z"/></svg>
+          </a>
+        </div>
+
+        <!-- IRDA badge -->
+        <div class="footer-irda-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+          IRDA Reg. No: DB-783/20 &nbsp;|&nbsp; Valid till Oct 2028
+        </div>
+      </div>
+
+      <!-- Col 2: Quick Links -->
+      <div class="footer-col">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Home</a></li>
+          <li><a href="#about"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>About Us</a></li>
+          <li><a href="#services"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Insurance Plans</a></li>
+          <li><a href="#compare"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Compare Plans</a></li>
+          <li><a href="#reviews"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Reviews</a></li>
+          <li><a href="#gallery"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Gallery</a></li>
+          <li><a href="#contact"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Insurance Types -->
+      <div class="footer-col">
+        <h4 class="footer-title">Our Plans</h4>
+        <ul class="footer-links">
+          <li><a href="#services" data-plan="life"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Life Insurance</a></li>
+          <li><a href="#services" data-plan="health"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Health Insurance</a></li>
+          <li><a href="#services" data-plan="vehicle"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Vehicle Insurance</a></li>
+          <li><a href="#services" data-plan="term"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Term Plans</a></li>
+          <li><a href="#services" data-plan="investment"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Investment Plans</a></li>
+          <li><a href="#services" data-plan="other"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>Other Plans</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Contact + Map -->
+      <div class="footer-col">
+        <h4 class="footer-title">Get In Touch</h4>
+
+        <div class="footer-contact-list">
+          <a href="tel:+1234567890" class="footer-contact-row">
+            <span class="footer-contact-icon" style="background:rgba(2,132,199,0.15);color:#0284c7;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+            </span>
+            <div>
+              <span class="footer-contact-label">Call Us</span>
+              <span class="footer-contact-value">+123-456-7890</span>
+            </div>
+          </a>
+
+          <a href="mailto:support@sureagency.com" class="footer-contact-row">
+            <span class="footer-contact-icon" style="background:rgba(13,148,136,0.15);color:#0d9488;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <div>
+              <span class="footer-contact-label">Email</span>
+              <span class="footer-contact-value">support@sureagency.com</span>
+            </div>
+          </a>
+
+          <a href="https://wa.me/1234567890" target="_blank" class="footer-contact-row">
+            <span class="footer-contact-icon" style="background:rgba(37,211,102,0.15);color:#25d366;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 32 32" fill="currentColor"><path d="M16 0C7.164 0 0 7.163 0 16c0 2.822.737 5.469 2.027 7.773L0 32l8.489-2.002A15.93 15.93 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm7.27 22.138c-.398-.199-2.352-1.161-2.717-1.293-.364-.133-.63-.199-.895.199-.265.398-1.027 1.293-1.26 1.558-.232.265-.464.298-.862.1-.398-.2-1.681-.62-3.202-1.976-1.183-1.056-1.982-2.36-2.214-2.758-.232-.398-.025-.613.174-.811.179-.178.398-.464.597-.696.199-.232.265-.398.398-.663.133-.265.066-.497-.033-.696-.1-.199-.895-2.157-1.227-2.953-.323-.775-.65-.67-.895-.683l-.762-.013c-.265 0-.696.1-1.06.497-.364.398-1.393 1.36-1.393 3.317s1.426 3.847 1.625 4.112c.199.265 2.807 4.286 6.802 6.01.95.41 1.692.655 2.27.839.953.303 1.822.26 2.508.158.765-.114 2.352-.962 2.684-1.89.332-.928.332-1.724.232-1.89-.099-.165-.364-.265-.762-.464z"/></svg>
+            </span>
+            <div>
+              <span class="footer-contact-label">WhatsApp</span>
+              <span class="footer-contact-value">Chat with us</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Embedded mini map (click opens Google Maps) -->
+        <a href="https://maps.google.com/?q=102+Blue+Heights+MG+Road+Mumbai+400001" target="_blank" class="footer-map-wrap" title="View on Google Maps">
+          <iframe
+            src="https://maps.google.com/maps?q=MG+Road+Mumbai&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            class="footer-map-iframe"
+            loading="lazy"
+            allowfullscreen
+            title="SureAgency Location">
+          </iframe>
+          <div class="footer-map-overlay">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+            <span>102, Blue Heights, MG Road, Mumbai</span>
+            <span class="footer-map-cta">Open in Google Maps →</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="footer-divider"></div>
+
+    <!-- Bottom bar -->
+    <div class="container footer-bottom">
+      <p class="footer-copy">© 2026 SureAgency. All rights reserved. IRDA Registered Broker — DB-783/20.</p>
+      <p class="footer-disclaimer">Insurance is the subject matter of solicitation. Please read the policy document carefully before investing. SureAgency is an IRDA licensed composite broker and does not underwrite any insurance products.</p>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
