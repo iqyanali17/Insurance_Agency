@@ -2,6 +2,76 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
+  // --- Hero Stats Count-Up ---
+  const statNumbers = document.querySelectorAll('.stats-bar .stat-number[data-count]');
+
+  if (statNumbers.length) {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let statsAnimated = false;
+
+    function formatStat(element, value) {
+      const decimals = Number(element.dataset.decimals || 0);
+      const suffix = element.dataset.suffix || '';
+      return `${value.toFixed(decimals)}${suffix}`;
+    }
+
+    function animateStats() {
+      if (statsAnimated) return;
+      statsAnimated = true;
+
+      if (reducedMotion) {
+        statNumbers.forEach(stat => {
+          stat.textContent = formatStat(stat, Number(stat.dataset.count));
+        });
+        return;
+      }
+
+      statNumbers.forEach((stat, index) => {
+        const target = Number(stat.dataset.count);
+        const duration = 1600;
+        const delay = index * 100;
+        let startTime;
+
+        function updateCount(timestamp) {
+          if (!startTime) startTime = timestamp;
+          const elapsed = timestamp - startTime;
+
+          if (elapsed < delay) {
+            window.requestAnimationFrame(updateCount);
+            return;
+          }
+
+          const progress = Math.min((elapsed - delay) / duration, 1);
+          const easedProgress = 1 - Math.pow(1 - progress, 3);
+          stat.textContent = formatStat(stat, target * easedProgress);
+
+          if (progress < 1) {
+            window.requestAnimationFrame(updateCount);
+          } else {
+            stat.textContent = formatStat(stat, target);
+          }
+        }
+
+        window.requestAnimationFrame(updateCount);
+      });
+    }
+
+    const statsBar = document.querySelector('.stats-bar');
+
+    if ('IntersectionObserver' in window && statsBar) {
+      const statsObserver = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+          animateStats();
+          statsObserver.disconnect();
+        }
+      }, { threshold: 0.35 });
+
+      statsObserver.observe(statsBar);
+    } else {
+      animateStats();
+    }
+  }
+
   // ─── Insurance Plan Modal ────────────────────────────────────────────────
 
   const planData = {
@@ -543,6 +613,87 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Initial attach
   attachGalleryClicks();
+
+  // --- Customer Reviews Carousel ---
+  const reviewsTrack = document.getElementById('reviewsTrack');
+  const reviewsPrevBtn = document.getElementById('reviewsPrevBtn');
+  const reviewsNextBtn = document.getElementById('reviewsNextBtn');
+
+  if (reviewsTrack && reviewsPrevBtn && reviewsNextBtn) {
+    const reviewsWrap = reviewsTrack.parentElement;
+    const reviewCards = Array.from(reviewsTrack.querySelectorAll('.review-card'));
+    const reviewsContainer = reviewsTrack.closest('.reviews-carousel-container');
+    const dots = document.createElement('div');
+    let reviewIndex = 0;
+    let maxReviewIndex = 0;
+
+    dots.className = 'reviews-carousel-dots';
+    dots.setAttribute('aria-label', 'Choose a review');
+    reviewsContainer.appendChild(dots);
+
+    reviewCards.forEach((card, index) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'reviews-carousel-dot';
+      dot.setAttribute('aria-label', `Show review ${index + 1}`);
+      dot.addEventListener('click', () => {
+        reviewIndex = Math.min(index, maxReviewIndex);
+        updateReviewsCarousel();
+      });
+      dots.appendChild(dot);
+    });
+
+    function getReviewStep() {
+      if (reviewCards.length < 2) return reviewCards[0]?.offsetWidth || 0;
+      return reviewCards[1].offsetLeft - reviewCards[0].offsetLeft;
+    }
+
+    function updateReviewsCarousel() {
+      const step = getReviewStep();
+      const wrapStyles = window.getComputedStyle(reviewsWrap);
+      const horizontalPadding =
+        parseFloat(wrapStyles.paddingLeft) + parseFloat(wrapStyles.paddingRight);
+      const availableWidth = reviewsWrap.clientWidth - horizontalPadding;
+      const visibleCards = Math.max(1, Math.floor((availableWidth + 1) / step));
+
+      maxReviewIndex = Math.max(0, reviewCards.length - visibleCards);
+      reviewIndex = Math.min(reviewIndex, maxReviewIndex);
+      reviewsTrack.style.transform = `translateX(-${reviewIndex * step}px)`;
+
+      reviewsPrevBtn.disabled = reviewIndex === 0;
+      reviewsNextBtn.disabled = reviewIndex === maxReviewIndex;
+
+      dots.querySelectorAll('.reviews-carousel-dot').forEach((dot, index) => {
+        const isActive = index === reviewIndex;
+        dot.classList.toggle('active', isActive);
+        dot.setAttribute('aria-current', isActive ? 'true' : 'false');
+        dot.hidden = index > maxReviewIndex;
+      });
+    }
+
+    reviewsPrevBtn.addEventListener('click', () => {
+      reviewIndex = Math.max(0, reviewIndex - 1);
+      updateReviewsCarousel();
+    });
+
+    reviewsNextBtn.addEventListener('click', () => {
+      reviewIndex = Math.min(maxReviewIndex, reviewIndex + 1);
+      updateReviewsCarousel();
+    });
+
+    reviewsContainer.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft') reviewsPrevBtn.click();
+      if (event.key === 'ArrowRight') reviewsNextBtn.click();
+    });
+
+    let reviewsResizeTimer;
+    window.addEventListener('resize', () => {
+      window.clearTimeout(reviewsResizeTimer);
+      reviewsResizeTimer = window.setTimeout(updateReviewsCarousel, 120);
+    });
+
+    updateReviewsCarousel();
+  }
 
   // --- Video Lightbox Modal ---
   const videoTriggers = document.querySelectorAll('.video-trigger');
